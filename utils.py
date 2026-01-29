@@ -1,8 +1,6 @@
 from pathlib import Path
 from typing import List
 
-from services.scraper import ScrapingResult
-
 
 async def load_domains(path: Path, limit: int) -> List[str]:
     domains: list[str] = []
@@ -18,10 +16,3 @@ async def load_domains(path: Path, limit: int) -> List[str]:
                 break
 
     return domains
-
-
-def display_result(result: ScrapingResult):
-    if result.success and result.data:
-        print(f"✅  {result.url} -> {result.data.pricing}")
-    else:
-        print(f"❌  {result.url} -> {result.error}")
