@@ -5,6 +5,9 @@ description = "Yet Another AI Scraper"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "httpx>=0.28.1",
+    "openai>=2.16.0",
     "pydantic>=2.10.6",
 ]
 
